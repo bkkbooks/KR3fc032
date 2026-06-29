@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc032/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 上加一算於平方籌一格內除實一百置方根一十爲初啇餘實二百六十一次倍初啇一十爲二廉有兩故倍之取二號籌列平方籌左實前加九算取列籌九格內二六一除餘實完爲二啇九總得開方爲一十九其二號籌九格之一八者兩廉也平方籌九格之八一者一隅也二啇雙位例積實二千八百九初啇起雙位在實前隔位加五算于平方籌五格內除實二千五百置方根五十爲初啇餘實三百九次倍五作一取一兩籌列平方籌左初啇五下加三算取列籌三格內三九除餘實完爲二啇三總得開方爲五十三蓋五籌本挨平方籌左是小數倍則兩廉爲一則是大數故加籌補小數本位
+  hash: sha256:b0e84af50a57c4f0b08cee9680a9ed4fe6147f634a8a824e2f4271181fdb12b1
+metadata:
+  title: 開平方說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc032.xml
+hash: sha256:7eba7c60978082aef2607a529386e595d2ea04df7f4efb882e2da60fbfcb3ef1

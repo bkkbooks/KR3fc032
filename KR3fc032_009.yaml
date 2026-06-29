@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc032/tls/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 開平方說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc032.xml
+hash: sha256:ffd633ceccfadf0389db9ac0d445bb9cbbe404095618d134406e12c2550ba6a4

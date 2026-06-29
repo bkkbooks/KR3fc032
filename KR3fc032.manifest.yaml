@@ -1,0 +1,251 @@
+canonical_identifier: bkk:krp/KR3fc032/v1
+canonical_location: https://kanripo.org/bkk/KR3fc032/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 開平方說
+  identifiers:
+    krp: KR3fc032
+  tags:
+    kr-categories: KR3fc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc032.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3fc032_001.yaml, hash: 'sha256:61b06918a640c5d9ac61db91727646bea77c754a55a587599be4a132c843208e'}
+  - {seq: 2, filename: KR3fc032_002.yaml, hash: 'sha256:add15f1911e0250e939bb14ecaf820a09664278f33f3b88c6f5b4c985e27bff0'}
+  - {seq: 3, filename: KR3fc032_003.yaml, hash: 'sha256:fab503c2a02d59482765c1a65c6c578df01bf2a376922d25029872b5fc212ced'}
+  - {seq: 4, filename: KR3fc032_004.yaml, hash: 'sha256:8870e3daae2e63b83d36815ec6161a955debaaf4a5b72edefd469743894ad1e1'}
+  - {seq: 5, filename: KR3fc032_005.yaml, hash: 'sha256:1b5a8e96c1344b02c48bc6d10775b13e4b07f435a1595e10d4205e88efad2bf1'}
+  - {seq: 6, filename: KR3fc032_006.yaml, hash: 'sha256:19318a6c031e92c1554943c11d8d45a925a55c2c108e70f76470f32388d09a54'}
+  - {seq: 7, filename: KR3fc032_007.yaml, hash: 'sha256:e8f2faded081c75da5290e98c702839885d60b981577d541a753d493f4a764d7'}
+  - {seq: 8, filename: KR3fc032_008.yaml, hash: 'sha256:2c67fd7291454205decb41ac761a99096dfb0d8bd0609ee0bf4d5be8546c7c0b'}
+  - {seq: 9, filename: KR3fc032_009.yaml, hash: 'sha256:ffd633ceccfadf0389db9ac0d445bb9cbbe404095618d134406e12c2550ba6a4'}
+  - {seq: 10, filename: KR3fc032_010.yaml, hash: 'sha256:df7957ce056952c2aef8551a20d9862e329c8c2777e1ffc68b541c33cd162a1e'}
+  - {seq: 11, filename: KR3fc032_011.yaml, hash: 'sha256:2ab1834243f771301991cbda6d2d572d22a509b6716c0271cb28482a041b9d9a'}
+  - {seq: 12, filename: KR3fc032_012.yaml, hash: 'sha256:d369a4a4b89469f0ec4a1c6d6fb3df7d4e8198e5cf29107ae51fadc0cc054354'}
+  - {seq: 13, filename: KR3fc032_013.yaml, hash: 'sha256:3f1c5dd01896696e84619981b7a243ba64a3d3924d36fc89571c956417b8f8b3'}
+  - {seq: 14, filename: KR3fc032_014.yaml, hash: 'sha256:f06f8ed19619bd154e5184879f0ad655d1743d34c4374c56e310c603dbc67cfe'}
+  - {seq: 15, filename: KR3fc032_015.yaml, hash: 'sha256:d372cf1aee8c4b8bc1f09882922b6cc3e917da732f2c32f8ed4ad85407a7b1d5'}
+  - {seq: 16, filename: KR3fc032_016.yaml, hash: 'sha256:97d3e70f041f66cd5d5a39367b6188ab51bc433565f7e560fe9755a765275e1f'}
+  - {seq: 17, filename: KR3fc032_017.yaml, hash: 'sha256:f79a127b0f5bd44aa547a36d02183a020307b2a4caa50b283519051f18a367e1'}
+  - {seq: 18, filename: KR3fc032_018.yaml, hash: 'sha256:926c44cefd75fb34d6a6210a16ed234b8b7ee065b6a833b4c9d4dccd720d9bf0'}
+  - {seq: 19, filename: KR3fc032_019.yaml, hash: 'sha256:da5f4348d815842a9c8c9d04e865ca172bb656ddd7a8d0da4149d8a88ba36990'}
+  - {seq: 20, filename: KR3fc032_020.yaml, hash: 'sha256:85df5934bacd06983fe3ee9bbc6e386866b18c82f78f70e390ecc407e97fdd65'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR3fc032_002.markers.yaml, hash: 'sha256:174076ae18ba9301643506d2d93ffa9308ffd07c43bddc8d9da200a2719a6a98'}
+  - {seq: 4, role: markers, filename: assets/KR3fc032_004.markers.yaml, hash: 'sha256:1b9f17ff451796fc37345abe90555433621a55154c7fb8797a04b735cbf5b1c0'}
+  - {seq: 6, role: markers, filename: assets/KR3fc032_006.markers.yaml, hash: 'sha256:425733dc9532402a162d5daa8967438e5a072fae63760028cf4a151213a0703a'}
+  - {seq: 8, role: markers, filename: assets/KR3fc032_008.markers.yaml, hash: 'sha256:286e8afc897fcafcbc0a89a785ad1b8e8b45eb6e088528cf8f66e8068f92ec17'}
+  - {seq: 10, role: markers, filename: assets/KR3fc032_010.markers.yaml, hash: 'sha256:116db39c0d889a4938a0930ecb15f946d235172a79eda3d2cebcacfe786cc76a'}
+  - {seq: 12, role: markers, filename: assets/KR3fc032_012.markers.yaml, hash: 'sha256:55e59a0aa6e2773a302d3d39e8d5163b30c0b100ab2d07e6393c3410269e9fd3'}
+  - {seq: 14, role: markers, filename: assets/KR3fc032_014.markers.yaml, hash: 'sha256:e3f6e7bba2374388588115c3b6c9a188e8ca6c856bdce719dacbcc2bea415ae8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 375
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 364
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 234
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 257
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 258
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 266
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 163
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 0
+  label: ''
+  type: section
+  level: 1
+hash: sha256:3a6abfe0bb942c5c1bdcbd4f46185272153d9db83d1964f72033f4484c9b3e73
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
